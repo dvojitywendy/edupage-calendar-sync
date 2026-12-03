@@ -1,0 +1,22 @@
+# Secrets — never commit
+.env
+
+# Your personal data files (commit only the *.example.csv templates)
+school_holidays.csv
+named_activities.csv
+
+# Generated output and logs
+*.ics
+*.log
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Your filled-in launchd files (commit only the *.template files)
+launchd/*.plist
