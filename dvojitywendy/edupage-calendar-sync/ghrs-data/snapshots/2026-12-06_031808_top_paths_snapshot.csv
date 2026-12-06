@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/dvojitywendy/edupage-calendar-sync,4,1
+/dvojitywendy/edupage-calendar-sync/tree/main/launchd,3,1
+/dvojitywendy/edupage-calendar-sync/actions,2,1
+/dvojitywendy/edupage-calendar-sync/actions/runs/47094275527,2,1
+/dvojitywendy/edupage-calendar-sync/actions/workflows/repo-stats.yml,2,1
+/dvojitywendy/edupage-calendar-sync/actions/runs/47094275527/job/144211015793,1,1
+/dvojitywendy/edupage-calendar-sync/blob/main/edupage_to_ics.py,1,1
+/dvojitywendy/edupage-calendar-sync/blob/main/launchd/com.edupage.sync.plist.template,1,1
+/dvojitywendy/edupage-calendar-sync/blob/main/launchd/com.edupage.trigger.plist.template,1,1
+/dvojitywendy/edupage-calendar-sync/new/main,1,1
